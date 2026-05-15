@@ -165,3 +165,7 @@ cd client/assets/
 mkdir images
 mv header.png images/
 cd images/
+cd ..
+find -name images/
+find -name images
+pwd
