@@ -197,3 +197,4 @@ cd ..
 mv freeCodeCamp.svg icons/
 mv CodeAlly.svg icons/
 mv CodeRoad.svg icons/
+find
