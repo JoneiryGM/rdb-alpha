@@ -188,3 +188,4 @@ mv CodeRoad.svg client/assets/images/
 mv freeCodeCamp.svg client/assets/images/
 ls --color=auto
 mkdir client/assets/icons
+cd client/assets/images/
