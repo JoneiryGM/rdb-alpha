@@ -164,3 +164,4 @@ mv header.png client/assets
 cd client/assets/
 mkdir images
 mv header.png images/
+cd images/
