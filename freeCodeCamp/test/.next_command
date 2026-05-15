@@ -55,3 +55,6 @@ mkdir images
 cd images/
 touch background.jpg
 cd ..
+rm -r images/
+ls --color=auto
+pwd
