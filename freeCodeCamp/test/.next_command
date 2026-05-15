@@ -235,3 +235,4 @@ ls --color=auto toms-website/
 find toms-website/
 find
 clear
+echo goodbye terminal
