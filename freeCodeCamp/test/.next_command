@@ -49,3 +49,4 @@ cd client/
 __vsc_prompt_cmd_original
 __vsc_prompt_cmd_original
 mkdir assets
+cd assets/
