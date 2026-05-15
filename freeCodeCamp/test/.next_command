@@ -231,3 +231,4 @@ find -name website-boilerplate/
 find website-boilerplate/
 cp --help
 cp -r website-boilerplate/ toms-website
+ls --color=auto toms-website/
