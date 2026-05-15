@@ -169,3 +169,12 @@ cd ..
 find -name images/
 find -name images
 pwd
+cd ..
+cd ..
+cd img/
+ls --color=auto
+mv footer.jpeg ..
+cd ..
+ls --color=auto
+mv footer.jpeg client/assets/images/
+cd img/
