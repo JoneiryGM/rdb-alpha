@@ -202,3 +202,4 @@ mkdir fonts
 touch fonts/roboto-bold.woff
 touch fonts/roboto-light.woff
 find fonts/
+touch fonts/lato-bold.woff
