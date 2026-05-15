@@ -186,3 +186,4 @@ mv background.jpg client/assets/images/
 mv CodeAlly.svg client/assets/images/
 mv CodeRoad.svg client/assets/images/
 mv freeCodeCamp.svg client/assets/images/
+ls --color=auto
