@@ -58,3 +58,4 @@ cd ..
 rm -r images/
 ls --color=auto
 pwd
+cd ../..
