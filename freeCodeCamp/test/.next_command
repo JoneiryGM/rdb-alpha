@@ -189,3 +189,4 @@ mv freeCodeCamp.svg client/assets/images/
 ls --color=auto
 mkdir client/assets/icons
 cd client/assets/images/
+mv CodeAlly.svg ..
