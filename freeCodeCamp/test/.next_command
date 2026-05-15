@@ -160,3 +160,7 @@ trap '__vsc_preexec_all "$_"' DEBUG
 __vsc_original_prompt_command=${PROMPT_COMMAND:-}
 pwd
 cd website/
+mv header.png client/assets
+cd client/assets/
+mkdir images
+mv header.png images/
