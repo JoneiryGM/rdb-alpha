@@ -190,3 +190,10 @@ ls --color=auto
 mkdir client/assets/icons
 cd client/assets/images/
 mv CodeAlly.svg ..
+mv CodeRoad.svg ..
+mv freeCodeCamp.svg
+mv freeCodeCamp.svg ..
+cd ..
+mv freeCodeCamp.svg icons/
+mv CodeAlly.svg icons/
+mv CodeRoad.svg icons/
