@@ -236,3 +236,4 @@ find toms-website/
 find
 clear
 echo goodbye terminal
+exit
