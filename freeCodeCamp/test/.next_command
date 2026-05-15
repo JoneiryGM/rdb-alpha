@@ -61,3 +61,12 @@ pwd
 cd ../..
 ls --color=auto
 cd client/
+ls --color=auto
+cd src/
+ls --color=auto
+cd ../..
+ls --color=auto
+find
+cd img/
+ls --color=auto
+mv header.png ..
