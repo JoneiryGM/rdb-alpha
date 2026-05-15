@@ -70,3 +70,6 @@ find
 cd img/
 ls --color=auto
 mv header.png ..
+cd ..
+ls --color=auto
+cd img/
