@@ -73,3 +73,5 @@ mv header.png ..
 cd ..
 ls --color=auto
 cd img/
+ls --color=auto
+cd ..
