@@ -52,3 +52,4 @@ mkdir assets
 cd assets/
 find
 mkdir images
+cd images/
