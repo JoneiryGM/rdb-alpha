@@ -228,3 +228,5 @@ cd ..
 ls --color=auto -l
 mv website/ website-boilerplate/
 find -name website-boilerplate/
+find website-boilerplate/
+cp --help
