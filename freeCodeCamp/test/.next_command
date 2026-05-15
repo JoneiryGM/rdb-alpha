@@ -230,3 +230,4 @@ mv website/ website-boilerplate/
 find -name website-boilerplate/
 find website-boilerplate/
 cp --help
+cp -r website-boilerplate/ toms-website
