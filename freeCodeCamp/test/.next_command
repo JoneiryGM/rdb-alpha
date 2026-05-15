@@ -178,3 +178,11 @@ cd ..
 ls --color=auto
 mv footer.jpeg client/assets/images/
 cd img/
+ls --color=auto
+mv background.jpg CodeAlly.svg CodeRoad.svg freeCodeCamp.svg ..
+cd ..
+rmdir img/
+mv background.jpg client/assets/images/
+mv CodeAlly.svg client/assets/images/
+mv CodeRoad.svg client/assets/images/
+mv freeCodeCamp.svg client/assets/images/
