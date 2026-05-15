@@ -206,3 +206,8 @@ touch fonts/lato-bold.woff
 touch fonts/lato-light.ttf
 find
 pwd
+cd ../..
+rm --help
+ls --color=auto
+rm -r fonts/
+ls --color=auto
